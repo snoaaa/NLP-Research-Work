@@ -1,0 +1,7 @@
+[
+ {
+  "label": "Basaa: Whisper base (zero-shot)",
+  "summary": "results/basaa_whisper-base.json",
+  "examples": "results/basaa_whisper-base.examples.json"
+ }
+]

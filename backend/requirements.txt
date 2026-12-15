@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+openai-whisper
+numpy
+# only needed for ASR_ENGINE=mms (adapters trained in training/mms_adapter_finetune.ipynb)
+transformers==4.46.3
+safetensors
+# tests
+pytest>=8
+httpx>=0.27

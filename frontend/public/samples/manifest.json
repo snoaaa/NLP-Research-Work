@@ -1,0 +1,142 @@
+[
+ {
+  "id": "Bas-0001-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "Singe",
+  "reference": "koy",
+  "file": "samples/basaa_0001_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0002-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "Éléphant",
+  "reference": "njok",
+  "file": "samples/basaa_0002_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0003-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "Oiseau",
+  "reference": "nyoni",
+  "file": "samples/basaa_0003_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0005-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "chèvre",
+  "reference": "ntomba",
+  "file": "samples/basaa_0005_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0006-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "Chat",
+  "reference": "finga",
+  "file": "samples/basaa_0006_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0007-v01-s01",
+  "language": "bas",
+  "category": "Animaux",
+  "french": "Chien",
+  "reference": "ngwo",
+  "file": "samples/basaa_0007_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0016-v01-s01",
+  "language": "bas",
+  "category": "Corps",
+  "french": "Ventre",
+  "reference": "libum",
+  "file": "samples/basaa_0016_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0021-v01-s01",
+  "language": "bas",
+  "category": "Corps",
+  "french": "bras",
+  "reference": "nàm",
+  "file": "samples/basaa_0021_v01_s01.webm",
+  "speaker": "Bas-Speak-1",
+  "split": "train"
+ },
+ {
+  "id": "Bas-0054-v01-s01",
+  "language": "bas",
+  "category": "Couleurs",
+  "french": "Blanc comme le papier",
+  "reference": "poba kili",
+  "file": "samples/basaa_0054_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ },
+ {
+  "id": "Bas-0057-v01-s01",
+  "language": "bas",
+  "category": "Couleurs",
+  "french": "Rose comme la fleur",
+  "reference": "nyu kimbɔ",
+  "file": "samples/basaa_0057_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ },
+ {
+  "id": "Bas-0067-v01-s01",
+  "language": "bas",
+  "category": "Couleurs",
+  "french": "Blanc comme le riz",
+  "reference": "pouba",
+  "file": "samples/basaa_0067_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ },
+ {
+  "id": "Bas-0074-v01-s01",
+  "language": "bas",
+  "category": "Couleurs",
+  "french": "Jaune comme le soleil",
+  "reference": "njoi njoi ki nutil",
+  "file": "samples/basaa_0074_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ },
+ {
+  "id": "Bas-0093-v01-s01",
+  "language": "bas",
+  "category": "Famille",
+  "french": "Dimanche.",
+  "reference": "sonde",
+  "file": "samples/basaa_0093_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ },
+ {
+  "id": "Bas-0099-v01-s01",
+  "language": "bas",
+  "category": "Famille",
+  "french": "Avec qui habites-tu ?",
+  "reference": "mni ndie im ni",
+  "file": "samples/basaa_0099_v01_s01.webm",
+  "speaker": "Bas-Speak-2",
+  "split": "test"
+ }
+]

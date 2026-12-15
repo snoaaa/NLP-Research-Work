@@ -1,0 +1,68 @@
+{
+  "language": "bas",
+  "model": "whisper-base",
+  "date": "2026-12-12 21:04",
+  "clips_total": 363,
+  "clips_scored": 362,
+  "clips_failed": 1,
+  "failures": [
+    [
+      "Bas-0168-v01-s01",
+      "empty_transcript"
+    ]
+  ],
+  "overall": {
+    "n": 362,
+    "wer": 3.3015,
+    "cer": 2.5657,
+    "exact_match": 0.0276
+  },
+  "per_speaker": {
+    "Bas-Speak-1": {
+      "n": 52,
+      "wer": 3.9417,
+      "cer": 3.0764,
+      "exact_match": 0.0
+    },
+    "Bas-Speak-2": {
+      "n": 52,
+      "wer": 2.3257,
+      "cer": 1.6884,
+      "exact_match": 0.0769
+    },
+    "Bas-Speak-3": {
+      "n": 52,
+      "wer": 3.8137,
+      "cer": 2.9574,
+      "exact_match": 0.0
+    },
+    "Bas-Speak-4": {
+      "n": 51,
+      "wer": 4.0793,
+      "cer": 3.2157,
+      "exact_match": 0.0392
+    },
+    "Bas-Speak-5": {
+      "n": 52,
+      "wer": 2.4048,
+      "cer": 1.7132,
+      "exact_match": 0.0577
+    },
+    "Bas-Speak-6": {
+      "n": 52,
+      "wer": 4.1429,
+      "cer": 3.4697,
+      "exact_match": 0.0192
+    },
+    "Bas-Speak-7": {
+      "n": 51,
+      "wer": 2.2069,
+      "cer": 1.4498,
+      "exact_match": 0.0
+    }
+  },
+  "empty_hypotheses": 2,
+  "median_clip_s": 1.8,
+  "normalisation": "NFC, lowercase, punctuation removed, spaces collapsed",
+  "reference_column": "translation"
+}
